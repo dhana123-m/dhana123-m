@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="248" viewBox="0 0 588 248" role="img" aria-label="Weightment Management System">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="100%" stop-color="#11162B" />
+    </linearGradient>
+    <radialGradient id="glow" cx="90%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <rect x="1" y="1" width="586" height="246" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="586" height="246" rx="16" fill="url(#glow)" />
+  <rect x="60" y="1" width="468" height="2" fill="url(#topBar)" />
+
+  <!-- Domain badge -->
+  <rect x="26" y="22" width="160" height="24" rx="12" fill="#171738" stroke="#312E81" />
+  <circle cx="40" cy="34" r="3.5" fill="#818CF8" />
+  <text x="51" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#C7D2FE">INDUSTRIAL DESKTOP</text>
+
+  <!-- Vector Scale / Hardware Badge -->
+  <rect x="524" y="20" width="38" height="38" rx="10" fill="#171738" stroke="#312E81" />
+  <line x1="533" y1="36" x2="553" y2="36" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="543" y1="30" x2="543" y2="48" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="536" y1="48" x2="550" y2="48" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round" />
+
+  <!-- Title -->
+  <text x="26" y="78" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">Weightment Management System</text>
+  <line x1="26" y1="96" x2="562" y2="96" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Bullets -->
+  <circle cx="33" cy="124" r="3" fill="#818CF8" />
+  <text x="46" y="128" class="sans" font-size="13.5" fill="#CBD5E1">Desktop weighbridge recording &amp; automated bill generation</text>
+  <circle cx="33" cy="154" r="3" fill="#818CF8" />
+  <text x="46" y="158" class="sans" font-size="13.5" fill="#CBD5E1">Direct dot-matrix printer receipt formatting for dispatch ops</text>
+
+  <!-- Stack Pills -->
+  <rect x="26" y="196" width="84" height="26" rx="6" fill="#141831" stroke="#312E81" />
+  <text x="68" y="213" text-anchor="middle" class="mono" font-size="11.5" fill="#C7D2FE">React.js</text>
+  <rect x="118" y="196" width="76" height="26" rx="6" fill="#141831" stroke="#312E81" />
+  <text x="156" y="213" text-anchor="middle" class="mono" font-size="11.5" fill="#C7D2FE">Node.js</text>
+  <rect x="202" y="196" width="64" height="26" rx="6" fill="#141831" stroke="#312E81" />
+  <text x="234" y="213" text-anchor="middle" class="mono" font-size="11.5" fill="#C7D2FE">MySQL</text>
+  <rect x="274" y="196" width="84" height="26" rx="6" fill="#141831" stroke="#312E81" />
+  <text x="316" y="213" text-anchor="middle" class="mono" font-size="11.5" fill="#C7D2FE">Electron</text>
+</svg>

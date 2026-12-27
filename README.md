@@ -16,33 +16,11 @@
   <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
 
-## ⚡ Engineering Focus
+## ⚡ Core Capabilities
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <b>🌐 Full-Stack Web Apps</b>
-      <br/>
-      <sub>End-to-end business ERPs, RESTful APIs, role-based flows, and responsive interfaces.</sub>
-      <br/><br/>
-      <code>React</code> · <code>Spring Boot</code> · <code>Node.js</code> · <code>FastAPI</code>
-    </td>
-    <td width="33%" valign="top">
-      <b>🖥️ Desktop &amp; Peripherals</b>
-      <br/>
-      <sub>Cross-platform desktop tooling with direct dot-matrix printer integration and automated billing.</sub>
-      <br/><br/>
-      <code>Electron</code> · <code>Node.js</code> · <code>MySQL</code>
-    </td>
-    <td width="33%" valign="top">
-      <b>📡 IoT &amp; Data Systems</b>
-      <br/>
-      <sub>Real-time edge telemetry ingestion, relational schema modeling, and risk forecasting.</sub>
-      <br/><br/>
-      <code>ESP32</code> · <code>Python</code> · <code>Prisma</code> · <code>SQLModel</code>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img width="100%" src="./assets/pillars-bento.svg" alt="Core Engineering Capabilities: Full-Stack Web Apps, Desktop &amp; Hardware, IoT &amp; Data Systems" />
+</div>
 
 ```ts
 const dhanasekar = {
@@ -62,49 +40,14 @@ const dhanasekar = {
 
 ## 🚀 Featured Systems
 
-<!-- Tip: Wrap any <h3> title in <a href="https://github.com/dhana123-m/REPO_NAME">...</a> to link live repositories -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>HEALTHCARE / RETAIL ERP</code></sub>
-      <h3>💊 MEDI — Pharmacy Management System</h3>
-      <ul>
-        <li>Full-stack pharmacy platform uniting inventory, purchasing, billing, and payment workflows.</li>
-        <li>Multi-branch operations with consolidated business reporting.</li>
-      </ul>
-      <b>Stack:</b> <code>React.js</code> · <code>Node.js</code> · <code>Express.js</code> · <code>MySQL</code> · <code>Prisma</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>INDUSTRIAL DESKTOP</code></sub>
-      <h3>⚖️ Weightment Management System</h3>
-      <ul>
-        <li>Desktop weighbridge software for vehicle weight capture and automated bill generation.</li>
-        <li>Native dot-matrix printer receipt formatting for industrial dispatch workflows.</li>
-      </ul>
-      <b>Stack:</b> <code>React.js</code> · <code>Node.js</code> · <code>MySQL</code> · <code>Electron</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>CONSTRUCTION ERP</code></sub>
-      <h3>🏢 Company Management System</h3>
-      <ul>
-        <li>Construction operations suite covering purchase, sales, inventory, and supplier tracking.</li>
-        <li>Integrated expense management and structured financial reporting.</li>
-      </ul>
-      <b>Stack:</b> <code>React.js</code> · <code>Spring Boot</code> · <code>MySQL</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>IOT &amp; PREDICTIVE ANALYTICS</code></sub>
-      <h3>🌱 Smart DWLR — IoT Groundwater Monitoring</h3>
-      <ul>
-        <li>Real-time groundwater sensor telemetry dashboard and early warning analytics platform.</li>
-        <li>Automated groundwater risk evaluation and forecasting pipeline.</li>
-      </ul>
-      <b>Stack:</b> <code>ESP32</code> · <code>Python</code> · <code>FastAPI</code> · <code>React.js</code> · <code>SQLModel</code>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/project-medi.svg" width="49%" alt="MEDI — Pharmacy Management System" />
+  <img src="./assets/project-weightment.svg" width="49%" alt="Weightment Management System" />
+</p>
+<p align="center">
+  <img src="./assets/project-company.svg" width="49%" alt="Company Management System" />
+  <img src="./assets/project-dwlr.svg" width="49%" alt="Smart DWLR — IoT Groundwater Monitoring" />
+</p>
 
 <div align="center">
   <img width="100%" src="./assets/divider.svg" alt="" />
@@ -135,37 +78,11 @@ const dhanasekar = {
   <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
 
-## 📊 GitHub Telemetry &amp; Activity
+## 📊 Live GitHub Telemetry
 
-<!-- Automated GitHub Actions Summary Cards -->
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Profile Details" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub Stats" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive Time" />
-</p>
-
-<details>
-<summary><b>📈 View Language Distribution Breakdown (Repos &amp; Commits)</b></summary>
-
-<br/>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos Per Language" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most Commit Language" />
-</p>
-
-</details>
-
-<!-- Live Streak & Contribution Graph -->
-<p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=dhana123-m&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dhana123-m&theme=tokyo-night&area=true&hide_border=true" alt="GitHub Activity Graph" />
-</p>
+<div align="center">
+  <img width="100%" src="./assets/live-telemetry.svg" alt="Live GitHub Telemetry Dashboard for dhana123-m" />
+</div>
 
 <!-- Contribution Snake (Adaptive Light/Dark Mode) -->
 <p align="center">
@@ -175,6 +92,24 @@ const dhanasekar = {
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dhana123-m/dhana123-m/output/github-snake.svg" />
   </picture>
 </p>
+
+<details>
+<summary><b>📈 View Extended Contribution Streak &amp; Profile Summary Cards</b></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=dhana123-m&theme=tokyonight&hide_border=true" alt="GitHub Streak" /></a>
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Profile Details" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive Time" />
+</p>
+
+</details>
 
 <div align="center">
   <img width="100%" src="./assets/footer-banner.svg" alt="Dhanasekar M — Building solutions, learning continuously, and turning ideas into reality." />

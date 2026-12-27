@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="248" viewBox="0 0 588 248" role="img" aria-label="Company Management System">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="100%" stop-color="#171420" />
+    </linearGradient>
+    <radialGradient id="glow" cx="90%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <rect x="1" y="1" width="586" height="246" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.3" />
+  <rect x="1" y="1" width="586" height="246" rx="16" fill="url(#glow)" />
+  <rect x="60" y="1" width="468" height="2" fill="url(#topBar)" />
+
+  <!-- Domain badge -->
+  <rect x="26" y="22" width="150" height="24" rx="12" fill="#23190B" stroke="#78350F" />
+  <circle cx="40" cy="34" r="3.5" fill="#F59E0B" />
+  <text x="51" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#FDE68A">CONSTRUCTION ERP</text>
+
+  <!-- Vector Building Badge -->
+  <rect x="524" y="20" width="38" height="38" rx="10" fill="#23190B" stroke="#78350F" />
+  <rect x="534" y="30" width="10" height="18" rx="1" fill="none" stroke="#F59E0B" stroke-width="1.6" />
+  <rect x="544" y="35" width="8" height="13" rx="1" fill="none" stroke="#F59E0B" stroke-width="1.6" />
+
+  <!-- Title -->
+  <text x="26" y="78" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">Company Management System</text>
+  <line x1="26" y1="96" x2="562" y2="96" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Bullets -->
+  <circle cx="33" cy="124" r="3" fill="#F59E0B" />
+  <text x="46" y="128" class="sans" font-size="13.5" fill="#CBD5E1">Construction operations for purchase, sales, inventory &amp; suppliers</text>
+  <circle cx="33" cy="154" r="3" fill="#F59E0B" />
+  <text x="46" y="158" class="sans" font-size="13.5" fill="#CBD5E1">Integrated expense tracking with structured financial reporting</text>
+
+  <!-- Stack Pills -->
+  <rect x="26" y="196" width="84" height="26" rx="6" fill="#1F1912" stroke="#78350F" />
+  <text x="68" y="213" text-anchor="middle" class="mono" font-size="11.5" fill="#FDE68A">React.js</text>
+  <rect x="118" y="196" width="104" height="26" rx="6" fill="#1F1912" stroke="#78350F" />
+  <text x="170" y="213" text-anchor="middle" class="mono" font-size="11.5" fill="#FDE68A">Spring Boot</text>
+  <rect x="230" y="196" width="64" height="26" rx="6" fill="#1F1912" stroke="#78350F" />
+  <text x="262" y="213" text-anchor="middle" class="mono" font-size="11.5" fill="#FDE68A">MySQL</text>
+</svg>
