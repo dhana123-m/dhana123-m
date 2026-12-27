@@ -1,20 +1,14 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=210&section=header&text=Dhanasekar%20M&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20%26%20IoT%20Systems%20Builder&descSize=16&descAlignY=60&descColor=BAE6FD&animation=fadeIn" alt="Dhanasekar M Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0369A1&height=200&section=header&text=Dhanasekar%20M&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20%C2%B7%20Desktop%20%C2%B7%20IoT%20Systems&descSize=16&descAlignY=62&animation=fadeIn" alt="Dhanasekar M Header Banner" />
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=660&lines=Full+Stack+Developer+%7C+Spring+Boot+%26+Node.js;Building+Real-World+Business%2C+Desktop+%26+IoT+Systems;Exploring+Backend+Architecture%2C+APIs+%26+Databases;Open+to+Software+Engineering+Roles+%26+Internships" alt="Typing SVG" />
-  </a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%7C+Spring+Boot+%26+Node.js;Building+Web%2C+Desktop+%26+IoT+Systems;Backend+APIs%2C+Databases+%26+Architecture;Open+to+Software+Roles+%26+Internships" alt="Typing SVG" /></a>
 </div>
 
 <p align="center">
-  <a href="https://github.com/dhana123-m">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/dhanasekar-m-73a62532b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <a href="https://github.com/dhana123-m"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/dhanasekar-m-73a62532b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-10B981?style=for-the-badge" alt="Open to Opportunities" />
   <img src="https://komarev.com/ghpvc/?username=dhana123-m&color=0284C7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
@@ -25,15 +19,23 @@
 
 ```ts
 const dhanasekar = {
-  role: "Computer Science Engineering Student & Full Stack Developer",
-  focus: ["Scalable Web Apps", "REST APIs", "Database Design", "IoT Telemetry"],
-  learning: ["Advanced Backend Engineering", "Software Architecture"],
+  role: "Full Stack Developer | CSE Student",
+  focus: [
+    "Scalable Web Apps",
+    "REST APIs",
+    "Database Design",
+    "IoT Telemetry",
+  ],
+  learning: [
+    "Advanced Backend Engineering",
+    "Software Architecture",
+  ],
   building: [
     "Business ERPs (Pharmacy & Construction)",
-    "Cross-Platform Desktop Systems (Electron + Hardware Printing)",
-    "Real-Time IoT Monitoring & Analytics (ESP32 + FastAPI)",
+    "Desktop Weighbridge Apps (Electron)",
+    "IoT Monitoring & Analytics (ESP32 + FastAPI)",
   ],
-  openTo: ["Internships", "Software Development Roles", "Open Source & Collaboration"],
+  openTo: "Internships & Software Developer Roles",
 };
 ```
 
