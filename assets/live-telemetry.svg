@@ -39,7 +39,7 @@
   <!-- KPI 1 -->
   <rect x="28" y="58" width="272" height="90" rx="12" fill="url(#kpiBg)" stroke="#1E293B" stroke-width="1.1" />
   <text x="46" y="82" class="mono" font-size="10.5" font-weight="600" letter-spacing="1" fill="#94A3B8">ANNUAL CONTRIBUTIONS</text>
-  <text x="46" y="117" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">110</text>
+  <text x="46" y="117" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">111</text>
   <text x="46" y="136" class="mono" font-size="11" fill="#38BDF8">27 active days in 12m</text>
 
   <!-- KPI 2 -->
@@ -52,7 +52,7 @@
   <rect x="608" y="58" width="272" height="90" rx="12" fill="url(#kpiBg)" stroke="#1E293B" stroke-width="1.1" />
   <text x="626" y="82" class="mono" font-size="10.5" font-weight="600" letter-spacing="1" fill="#94A3B8">PUBLIC REPOSITORIES</text>
   <text x="626" y="117" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">46</text>
-  <text x="626" y="136" class="mono" font-size="11" fill="#34D399">80 commits · 0 PRs · 0 stars</text>
+  <text x="626" y="136" class="mono" font-size="11" fill="#34D399">81 commits · 0 PRs · 0 stars</text>
 
   <!-- KPI 4 -->
   <rect x="898" y="58" width="274" height="90" rx="12" fill="url(#kpiBg)" stroke="#1E293B" stroke-width="1.1" />
@@ -63,7 +63,7 @@
   <!-- Bottom Left: 60-Day Activity Sparkline -->
   <rect x="28" y="166" width="626" height="190" rx="12" fill="#09101D" stroke="#1E293B" stroke-width="1.1" />
   <text x="50" y="194" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">60-Day Activity Velocity</text>
-  <text x="632" y="194" text-anchor="end" class="mono" font-size="11" fill="#38BDF8">17 contributions · Peak 4/day</text>
+  <text x="632" y="194" text-anchor="end" class="mono" font-size="11" fill="#38BDF8">18 contributions · Peak 5/day</text>
   <line x1="50.0" y1="295.5" x2="628.0" y2="295.5" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="3 4" />
     <line x1="50.0" y1="269.0" x2="628.0" y2="269.0" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="3 4" />
     <line x1="50.0" y1="242.5" x2="628.0" y2="242.5" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="3 4" />
@@ -97,27 +97,27 @@
     <rect x="300.5" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="310.1" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="319.7" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
-    <rect x="329.4" y="248.5" width="7.0" height="73.5" rx="2" fill="#38BDF8" opacity="0.28" />
+    <rect x="329.4" y="263.2" width="7.0" height="58.8" rx="2" fill="#38BDF8" opacity="0.28" />
     <rect x="339.0" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="348.6" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
-    <rect x="358.3" y="273.0" width="7.0" height="49.0" rx="2" fill="#38BDF8" opacity="0.28" />
+    <rect x="358.3" y="282.8" width="7.0" height="39.2" rx="2" fill="#38BDF8" opacity="0.28" />
     <rect x="367.9" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="377.5" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
-    <rect x="387.2" y="248.5" width="7.0" height="73.5" rx="2" fill="#38BDF8" opacity="0.28" />
-    <rect x="396.8" y="273.0" width="7.0" height="49.0" rx="2" fill="#38BDF8" opacity="0.28" />
+    <rect x="387.2" y="263.2" width="7.0" height="58.8" rx="2" fill="#38BDF8" opacity="0.28" />
+    <rect x="396.8" y="282.8" width="7.0" height="39.2" rx="2" fill="#38BDF8" opacity="0.28" />
     <rect x="406.4" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="416.1" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="425.7" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="435.3" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="445.0" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
-    <rect x="454.6" y="297.5" width="7.0" height="24.5" rx="2" fill="#38BDF8" opacity="0.28" />
+    <rect x="454.6" y="302.4" width="7.0" height="19.6" rx="2" fill="#38BDF8" opacity="0.28" />
     <rect x="464.2" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="473.9" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="483.5" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="493.1" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="502.8" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="512.4" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
-    <rect x="522.0" y="273.0" width="7.0" height="49.0" rx="2" fill="#38BDF8" opacity="0.28" />
+    <rect x="522.0" y="282.8" width="7.0" height="39.2" rx="2" fill="#38BDF8" opacity="0.28" />
     <rect x="531.7" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="541.3" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="550.9" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
@@ -128,8 +128,8 @@
     <rect x="599.1" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="608.7" y="320.0" width="7.0" height="2.0" rx="2" fill="#1E293B" opacity="0.45" />
     <rect x="618.4" y="224.0" width="7.0" height="98.0" rx="2" fill="#38BDF8" opacity="0.28" />
-    <polygon points="53.5,322.0 53.5,320.0 63.1,320.0 72.8,320.0 82.4,320.0 92.0,320.0 101.7,320.0 111.3,320.0 121.0,320.0 130.6,320.0 140.2,320.0 149.8,320.0 159.5,320.0 169.1,320.0 178.8,320.0 188.4,320.0 198.0,320.0 207.7,320.0 217.3,320.0 226.9,320.0 236.6,320.0 246.2,320.0 255.8,320.0 265.4,320.0 275.1,320.0 284.7,320.0 294.3,320.0 304.0,320.0 313.6,320.0 323.2,320.0 332.9,248.5 342.5,320.0 352.1,320.0 361.8,273.0 371.4,320.0 381.0,320.0 390.7,248.5 400.3,273.0 409.9,320.0 419.6,320.0 429.2,320.0 438.8,320.0 448.5,320.0 458.1,297.5 467.7,320.0 477.4,320.0 487.0,320.0 496.6,320.0 506.3,320.0 515.9,320.0 525.5,273.0 535.2,320.0 544.8,320.0 554.4,320.0 564.1,320.0 573.7,320.0 583.3,320.0 593.0,320.0 602.6,320.0 612.2,320.0 621.9,224.0 621.9,322.0" fill="url(#sparkArea)" />
-    <polyline points="53.5,320.0 63.1,320.0 72.8,320.0 82.4,320.0 92.0,320.0 101.7,320.0 111.3,320.0 121.0,320.0 130.6,320.0 140.2,320.0 149.8,320.0 159.5,320.0 169.1,320.0 178.8,320.0 188.4,320.0 198.0,320.0 207.7,320.0 217.3,320.0 226.9,320.0 236.6,320.0 246.2,320.0 255.8,320.0 265.4,320.0 275.1,320.0 284.7,320.0 294.3,320.0 304.0,320.0 313.6,320.0 323.2,320.0 332.9,248.5 342.5,320.0 352.1,320.0 361.8,273.0 371.4,320.0 381.0,320.0 390.7,248.5 400.3,273.0 409.9,320.0 419.6,320.0 429.2,320.0 438.8,320.0 448.5,320.0 458.1,297.5 467.7,320.0 477.4,320.0 487.0,320.0 496.6,320.0 506.3,320.0 515.9,320.0 525.5,273.0 535.2,320.0 544.8,320.0 554.4,320.0 564.1,320.0 573.7,320.0 583.3,320.0 593.0,320.0 602.6,320.0 612.2,320.0 621.9,224.0" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="53.5,322.0 53.5,320.0 63.1,320.0 72.8,320.0 82.4,320.0 92.0,320.0 101.7,320.0 111.3,320.0 121.0,320.0 130.6,320.0 140.2,320.0 149.8,320.0 159.5,320.0 169.1,320.0 178.8,320.0 188.4,320.0 198.0,320.0 207.7,320.0 217.3,320.0 226.9,320.0 236.6,320.0 246.2,320.0 255.8,320.0 265.4,320.0 275.1,320.0 284.7,320.0 294.3,320.0 304.0,320.0 313.6,320.0 323.2,320.0 332.9,263.2 342.5,320.0 352.1,320.0 361.8,282.8 371.4,320.0 381.0,320.0 390.7,263.2 400.3,282.8 409.9,320.0 419.6,320.0 429.2,320.0 438.8,320.0 448.5,320.0 458.1,302.4 467.7,320.0 477.4,320.0 487.0,320.0 496.6,320.0 506.3,320.0 515.9,320.0 525.5,282.8 535.2,320.0 544.8,320.0 554.4,320.0 564.1,320.0 573.7,320.0 583.3,320.0 593.0,320.0 602.6,320.0 612.2,320.0 621.9,224.0 621.9,322.0" fill="url(#sparkArea)" />
+    <polyline points="53.5,320.0 63.1,320.0 72.8,320.0 82.4,320.0 92.0,320.0 101.7,320.0 111.3,320.0 121.0,320.0 130.6,320.0 140.2,320.0 149.8,320.0 159.5,320.0 169.1,320.0 178.8,320.0 188.4,320.0 198.0,320.0 207.7,320.0 217.3,320.0 226.9,320.0 236.6,320.0 246.2,320.0 255.8,320.0 265.4,320.0 275.1,320.0 284.7,320.0 294.3,320.0 304.0,320.0 313.6,320.0 323.2,320.0 332.9,263.2 342.5,320.0 352.1,320.0 361.8,282.8 371.4,320.0 381.0,320.0 390.7,263.2 400.3,282.8 409.9,320.0 419.6,320.0 429.2,320.0 438.8,320.0 448.5,320.0 458.1,302.4 467.7,320.0 477.4,320.0 487.0,320.0 496.6,320.0 506.3,320.0 515.9,320.0 525.5,282.8 535.2,320.0 544.8,320.0 554.4,320.0 564.1,320.0 573.7,320.0 583.3,320.0 593.0,320.0 602.6,320.0 612.2,320.0 621.9,224.0" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
     <circle cx="621.9" cy="224.0" r="4" fill="#0B1220" stroke="#38BDF8" stroke-width="2" />
   <text x="50" y="344" class="mono" font-size="10" fill="#64748B">2026-10-29</text>
   <text x="632" y="344" text-anchor="end" class="mono" font-size="10" fill="#64748B">2026-12-27</text>
